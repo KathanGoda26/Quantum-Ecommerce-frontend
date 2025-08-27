@@ -1,0 +1,25 @@
+body {
+  margin: 0;
+  background: transparent;
+  color: var(--text-color);
+}
+
+h1, h2, h3 {
+  margin-bottom: 10px;
+}
+
+button {
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+button:hover {
+  background-color: #1e40af;
+}
+
+
